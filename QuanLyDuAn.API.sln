@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuanLyDuAn.API", "QuanLyDuAn.API.csproj", "{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7499E75E-77D8-4CEA-A770-65417B701139}
+	EndGlobalSection
+EndGlobal

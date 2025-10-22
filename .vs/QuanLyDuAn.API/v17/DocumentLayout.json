@@ -1,0 +1,434 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DUAN\\QuanLyDuAn.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\services\\projectcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:services\\projectcodeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\services\\auditlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:services\\auditlogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\auditlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\auditlogscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\auditlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\auditlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\systemsettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\systemsettingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\systemsettingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\systemsettingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\projectreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\projectreportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\projectcoderuledtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\projectcoderuledtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\projectcoderulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\projectcoderulescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\usermanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\usermanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\departmentmanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\departmentmanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\services\\excelexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:services\\excelexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\models\\quanlyduandbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:models\\quanlyduandbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\costcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\costcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\controllers\\projectcostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:controllers\\projectcostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|d:\\duan\\quanlyduan.api\\dtos\\costmanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53ACC1E2-C755-4DA9-8848-D3A0FA57CE82}|QuanLyDuAn.API.csproj|solutionrelative:dtos\\costmanagementdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAwwKsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T18:56:39.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuditLogsController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\AuditLogsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuditLogsController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\AuditLogsController.cs",
+              "RelativeToolTip": "Controllers\\AuditLogsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:54:52.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuditLogDto.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\AuditLogDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\AuditLogDto.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\AuditLogDto.cs",
+              "RelativeToolTip": "DTOs\\AuditLogDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:53:51.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectCodeService.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Services\\ProjectCodeService.cs",
+              "RelativeDocumentMoniker": "Services\\ProjectCodeService.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Services\\ProjectCodeService.cs",
+              "RelativeToolTip": "Services\\ProjectCodeService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:11:47.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAgwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:40:40.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuditLogService.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Services\\AuditLogService.cs",
+              "RelativeDocumentMoniker": "Services\\AuditLogService.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Services\\AuditLogService.cs",
+              "RelativeToolTip": "Services\\AuditLogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:58:58.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SystemSettingsController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\SystemSettingsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SystemSettingsController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\SystemSettingsController.cs",
+              "RelativeToolTip": "Controllers\\SystemSettingsController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:51:26.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAwwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:56:27.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SystemSettingDtos.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\SystemSettingDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\SystemSettingDtos.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\SystemSettingDtos.cs",
+              "RelativeToolTip": "DTOs\\SystemSettingDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:50:30.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProjectCodeRuleDtos.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\ProjectCodeRuleDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\ProjectCodeRuleDtos.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\ProjectCodeRuleDtos.cs",
+              "RelativeToolTip": "DTOs\\ProjectCodeRuleDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T14:49:22.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportDtos.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\ReportDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\ReportDtos.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\ReportDtos.cs",
+              "RelativeToolTip": "DTOs\\ReportDtos.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAkwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:56:08.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAwwLgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:57:35.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProjectReportsController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectReportsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectReportsController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectReportsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectReportsController.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAwwN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T10:20:15.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserManagementDtos.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\UserManagementDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserManagementDtos.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\UserManagementDtos.cs",
+              "RelativeToolTip": "DTOs\\UserManagementDtos.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:44:54.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProjectCodeRulesController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectCodeRulesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectCodeRulesController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectCodeRulesController.cs",
+              "RelativeToolTip": "Controllers\\ProjectCodeRulesController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T14:49:43.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\RegisterDto.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:55:23.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentsController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:36:47.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentManagementDtos.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\DepartmentManagementDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\DepartmentManagementDtos.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\DepartmentManagementDtos.cs",
+              "RelativeToolTip": "DTOs\\DepartmentManagementDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:36:22.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExcelExportService.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Services\\ExcelExportService.cs",
+              "RelativeDocumentMoniker": "Services\\ExcelExportService.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Services\\ExcelExportService.cs",
+              "RelativeToolTip": "Services\\ExcelExportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:14:28.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuanLyDuAnDbContext.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Models\\QuanLyDuAnDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\QuanLyDuAnDbContext.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Models\\QuanLyDuAnDbContext.cs",
+              "RelativeToolTip": "Models\\QuanLyDuAnDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:56:38.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProjectCostsController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectCostsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProjectCostsController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\ProjectCostsController.cs",
+              "RelativeToolTip": "Controllers\\ProjectCostsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T06:05:29.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CostCategoriesController.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\CostCategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CostCategoriesController.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\Controllers\\CostCategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CostCategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T06:03:59.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CostManagementDtos.cs",
+              "DocumentMoniker": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\CostManagementDtos.cs",
+              "RelativeDocumentMoniker": "DTOs\\CostManagementDtos.cs",
+              "ToolTip": "D:\\DUAN\\QuanLyDuAn.API\\DTOs\\CostManagementDtos.cs",
+              "RelativeToolTip": "DTOs\\CostManagementDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T06:01:30.272Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
